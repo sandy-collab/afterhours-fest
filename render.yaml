@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: afterhours-fest
+    runtime: python
+    plan: free
+    region: singapore
+    repo: https://github.com/sandy-collab/afterhours-fest.git
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    healthCheckPath: /healthz
+    autoDeployTrigger: off
+    envVars:
+      - key: DATA_DIR
+        value: /tmp/afterhours

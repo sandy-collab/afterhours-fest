@@ -18,6 +18,12 @@ Open `http://localhost:8000`. To use another host port or data directory, copy `
 
 The container recipe and Compose service are in [Dockerfile](Dockerfile) and [docker-compose.yml](docker-compose.yml). The app is implemented in its own Python, HTML, CSS, and JavaScript files; it does not require a starter framework or third-party packages.
 
+## Deploy a demo to Render
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sandy-collab/afterhours-fest)
+
+The Render Blueprint is in [render.yaml](render.yaml). Review and approve the service in your Render account to create a public `.onrender.com` URL. The free service sleeps after 15 minutes without traffic, and its local SQLite data resets on restart; this is suitable for a prototype demo, not durable data storage.
+
 ## Quick edits
 
 - Fest title, descriptions, organizer bio, photo and links: `index.html`.
