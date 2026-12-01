@@ -12,3 +12,5 @@ afterhours-showcase-draft.mp4
 afterhours-with-voice.mp4
 afterhours-showcase-cover.png
 Record*.mp3
+afterhours-deploy.*
+.deploy-upload/
