@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f4ef" />
+  <meta name="description" content="The official landing page for Afterhours, Northstar College's culture fest." />
+  <title>AFTERHOURS — Northstar Fest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="live-dot"></span> THE CAMPUS IS YOURS · FEB 19—21, 2027 <span class="announcement-tail">SCROLL FOR THE GOOD STUFF ↓</span></div>
+  <header class="nav-wrap">
+    <a class="wordmark" href="#home" aria-label="Afterhours home">AH<span>®</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#events">EVENTS <span>01</span></a><a href="#schedule">SCHEDULE <span>02</span></a><a href="#about">THE HUMAN <span>03</span></a>
+      <button class="theme-toggle" aria-label="Switch to dark mode"><span class="theme-icon">◐</span><span class="theme-label">LIGHT</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-mark">✳</span> NORTHSTAR COLLEGE PRESENTS</p>
+        <h1>MAKE SOME<br /><span class="outline-text">NOISE.</span></h1>
+        <p class="hero-description">Three days. One campus. A thousand ways to be a little louder than usual.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#events">FIND YOUR THING <span>↘</span></a><span class="hero-note">NO RSVP. JUST SHOW UP.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract black and white festival poster artwork" role="img">
+        <div class="sunburst"></div><div class="art-stamp">LIVE<br />LOUD<br /><span>✳</span></div>
+        <div class="art-side">ANNUAL CULTURE FEST · EST. MMXXI</div><div class="art-date">19<br /><i>—</i><br />21</div>
+        <div class="art-caption">A LITTLE BIT OF EVERYTHING<br /><b>ALL IN ONE PLACE.</b></div>
+        <div class="art-ring"></div>
+      </div>
+      <div class="hero-bottom"><span>2027 / VOL. VI</span><span>12.9716° N&nbsp;&nbsp; 77.5946° E</span><span>INDEPENDENTLY UNPREDICTABLE <b>↗</b></span></div>
+    </section>
+
+    <section class="countdown-band" aria-label="Countdown to the fest"><div class="count-label"><span class="live-dot"></span> THE COUNTDOWN IS ON</div><div class="count-units"><div><strong id="days">000</strong><span>DAYS</span></div><b>:</b><div><strong id="hours">00</strong><span>HOURS</span></div><b>:</b><div><strong id="minutes">00</strong><span>MINUTES</span></div><b>:</b><div><strong id="seconds">00</strong><span>SECONDS</span></div></div><div class="count-note">GET EXCITED.<br />GET SOME SLEEP.</div></section>
+
+    <section class="events section-pad" id="events">
+      <div class="section-heading reveal"><div><p class="eyebrow">01 / THE LINEUP</p><h2>Pick your<br /><span class="outline-text">PERSONALITY.</span></h2></div><p class="section-aside">A little bit competitive.<br />A little bit chaotic.<br />A whole lot of fun.</p></div>
+      <div class="filter-row reveal" role="group" aria-label="Filter events"><button class="filter active" data-filter="all">ALL THE THINGS <span>06</span></button><button class="filter" data-filter="stage">ON STAGE</button><button class="filter" data-filter="hands">HANDS ON</button><button class="filter" data-filter="outside">OUTSIDE</button></div>
+      <div class="event-grid">
+        <article class="event-card card-1 reveal" data-category="stage"><div class="card-top"><span>01 — THE CROWD-PLEASER</span><span>↗</span></div><div class="card-art art-mic"><span>TURN<br />IT<br /><i>UP.</i></span><b>♫</b><div class="mic-line"></div></div><div class="card-info"><div><h3>Battle of the Bands</h3><p>New sounds. Big feelings. Zero chill.</p></div><span class="tag">MUSIC</span></div></article>
+        <article class="event-card card-2 reveal" data-category="hands"><div class="card-top"><span>02 — THE SHOW-OFF</span><span>↗</span></div><div class="card-art art-canvas"><span>MAKE<br />A LITTLE<br /><i>MESS.</i></span><b>◌</b><div class="paint paint-a"></div><div class="paint paint-b"></div></div><div class="card-info"><div><h3>Make It / Break It</h3><p>Quick-fire art, questionable glue.</p></div><span class="tag">WORKSHOP</span></div></article>
+        <article class="event-card card-3 reveal" data-category="outside"><div class="card-top"><span>03 — THE SUN SEEKER</span><span>↗</span></div><div class="card-art art-games"><span>OUT OF<br />OFFICE.<br /><i>IRL.</i></span><b>✳</b><div class="ball"></div></div><div class="card-info"><div><h3>Campus Field Day</h3><p>Badminton, relay races, no excuses.</p></div><span class="tag">GAMES</span></div></article>
+        <article class="event-card card-4 reveal" data-category="stage"><div class="card-top"><span>04 — THE MAIN CHARACTER</span><span>↗</span></div><div class="card-art art-film"><span>YOUR<br />15 MIN<br /><i>STARTS NOW.</i></span><b>✦</b><div class="film-circle"></div></div><div class="card-info"><div><h3>Lights, Campus, Action</h3><p>Short films made by our own.</p></div><span class="tag">SCREENING</span></div></article>
+        <article class="event-card card-5 reveal" data-category="hands"><div class="card-top"><span>05 — THE FOODIE</span><span>↗</span></div><div class="card-art art-food"><span>GOOD<br />FOOD.<br /><i>GOOD MOOD.</i></span><b>☻</b><div class="plate"></div></div><div class="card-info"><div><h3>Midnight Canteen</h3><p>Student kitchens. Extra servings.</p></div><span class="tag">FOOD</span></div></article>
+        <article class="event-card card-6 reveal" data-category="stage"><div class="card-top"><span>06 — THE DANCE-FLOOR MAGNET</span><span>↗</span></div><div class="card-art art-dance"><span>ONE MORE<br /><i>SONG.</i></span><b>✳</b><div class="dance-dots"></div></div><div class="card-info"><div><h3>After Dark</h3><p>The last set. The best set.</p></div><span class="tag">DJ SET</span></div></article>
+      </div>
+      <div class="community-events">
+        <div class="community-heading"><div><p class="eyebrow">COMMUNITY BOARD / EVENTS FROM EVERY CAMPUS</p><h3>COLLEGE, MEET COLLEGE.</h3></div><span class="db-status" id="db-status"><i></i> CONNECTING TO DATABASE</span></div>
+        <p class="community-intro">Festivals, open mics, hackathons, field days — share what's happening at your college and find your next reason to show up.</p>
+        <label class="college-filter-label" for="college-filter">SEARCH WORLDWIDE EVENTS</label>
+        <div class="college-filter-wrap"><input id="college-filter" type="search" placeholder="College, event, city, or country" autocomplete="off" /><span>⌕</span></div>
+        <div id="submitted-events" class="submitted-events" aria-live="polite"></div>
+        <div class="my-registrations" id="my-registrations" hidden><strong>YOUR SAVED SPOTS</strong><div id="registration-list"></div></div>
+        <div class="auth-box">
+          <div class="auth-copy"><span class="auth-eyebrow">OPEN TO STUDENTS EVERYWHERE</span><p id="auth-status">Sign in or create an account to add your college event.</p></div>
+          <div class="auth-actions"><button class="button button-dark auth-trigger" id="auth-trigger" type="button">LOG IN / JOIN <span>↗</span></button><button class="button button-dark" id="logout-button" type="button" hidden>LOG OUT <span>↗</span></button></div>
+          <form id="auth-form" class="auth-form" hidden>
+            <div class="auth-modes"><button type="button" class="auth-mode active" data-mode="login">LOG IN</button><button type="button" class="auth-mode" data-mode="signup">CREATE ACCOUNT</button></div>
+            <label id="display-name-field" hidden>DISPLAY NAME<input name="display_name" maxlength="60" autocomplete="name" placeholder="What should we call you?" /></label>
+            <label>EMAIL<input name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" /></label>
+            <label>PASSWORD<input name="password" type="password" required minlength="10" maxlength="128" autocomplete="current-password" placeholder="At least 10 characters" /></label>
+            <button class="button button-dark" type="submit" id="auth-submit">LOG IN <span>↗</span></button>
+            <p class="form-message" id="auth-message" role="status"></p>
+            <p class="auth-note">Use a password you can remember. Email verification and password recovery aren’t set up yet.</p>
+          </form>
+        </div>
+        <details class="event-upload" id="event-upload" hidden><summary><span>＋</span> ADD AN EVENT TO THE WORLDWIDE BOARD</summary>
+          <form id="event-form">
+            <label>COUNTRY<input name="country" required maxlength="80" placeholder="e.g. India, Brazil, Japan" autocomplete="country-name" /></label>
+            <label>CITY<input name="city" maxlength="80" placeholder="Where is it happening?" autocomplete="address-level2" /></label>
+            <label>YOUR COLLEGE<input name="college" required maxlength="100" placeholder="e.g. Northstar College" /></label>
+            <label>EVENT NAME<input name="title" required maxlength="90" placeholder="e.g. Rooftop poetry night" /></label>
+            <label>DATE<input name="event_date" type="date" required /></label>
+            <label>LAST DAY (IF MULTI-DAY)<input name="event_end_date" type="date" /></label>
+            <label>TIME<input name="event_time" type="time" /></label>
+            <label>LOCATION<input name="venue" maxlength="100" placeholder="Where should people meet?" /></label>
+            <label class="form-wide">A LITTLE ABOUT IT<textarea name="description" rows="3" maxlength="280" placeholder="What should people know?"></textarea></label>
+            <label>CATEGORY<select name="category"><option value="stage">On stage</option><option value="hands">Hands on</option><option value="outside">Outside</option><option value="other">Other</option></select></label>
+            <input type="hidden" name="event_utc_offset" />
+            <button class="button button-dark" type="submit">SAVE EVENT <span>↗</span></button>
+            <p class="form-message" id="form-message" role="status"></p>
+          </form>
+        </details>
+        <p class="db-note">Your event will be visible worldwide. Dates use your device’s local time zone. App registrations save your place here; use an organizer’s official link for admission or tickets. Phone notifications need permission and a supported secure browser.</p>
+      </div>
+      <a class="text-link reveal" href="#schedule">THERE'S MORE TO THE DAY <span>↘</span></a>
+    </section>
+
+    <section class="schedule section-pad" id="schedule"><div class="schedule-head reveal"><div><p class="eyebrow">02 / MAKE A PLAN (OR DON'T)</p><h2>YOUR DAY,<br /><span class="outline-text">YOUR CALL.</span></h2></div><p class="section-aside">Three days of things happening<br />at the same time. Naturally.</p></div>
+      <div class="day-tabs reveal" role="tablist" aria-label="Schedule day"><button class="day-tab active" role="tab" aria-selected="true" data-day="0"><span>DAY 01</span><b>FRI, FEB 19</b><i>THE WARM-UP</i></button><button class="day-tab" role="tab" aria-selected="false" data-day="1"><span>DAY 02</span><b>SAT, FEB 20</b><i>THE BIG ONE</i></button><button class="day-tab" role="tab" aria-selected="false" data-day="2"><span>DAY 03</span><b>SUN, FEB 21</b><i>THE WIND-DOWN</i></button></div>
+      <div class="schedule-list reveal" id="schedule-list" role="tabpanel"></div><p class="schedule-foot">* TIMINGS ARE A LITTLE FLEXIBLE. THE FUN ISN'T.</p>
+    </section>
+
+    <section class="about section-pad" id="about"><div class="about-kicker reveal"><p class="eyebrow">03 / THE HUMAN BEHIND THE HYPE</p><span class="about-scribble">(HI, THAT'S ME)</span></div><div class="about-layout reveal"><div class="portrait-frame"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Portrait of the fest organizer — replace with your photo" /><span class="portrait-caption">ME, PROBABLY FIXING A MIC</span><span class="portrait-number">✳</span></div><div class="about-copy"><h2>MADE WITH<br /><span class="outline-text">A LITTLE LOVE.</span></h2><p class="about-name">HEY, I'M <b>YOUR NAME.</b> <span>✳</span></p><p>I’m a student, a chronic list-maker, and the person who said “what if we made campus feel like everywhere at once?” This fest is a love letter to the things we make, the people we find, and the stories that start with “you had to be there.”</p><p>See you in the crowd. I’ll be the one with the clipboard.</p><a class="button button-dark" href="mailto:hello@northstar.example">SAY HELLO <span>↗</span></a><span class="about-edit">EDIT YOUR NAME, BIO & PHOTO IN <code>index.html</code></span></div></div></section>
+
+    <section class="closing"><div class="closing-stamp">SEE<br />YOU<br /><span>THERE!</span></div><p>YOUR CAMPUS.<br />YOUR PEOPLE.<br /><i>YOUR THREE DAYS.</i></p><a href="#home" aria-label="Back to top">↑</a></section>
+  </main>
+  <footer><a class="wordmark" href="#home">AH<span>®</span></a><span>AFTERHOURS 2027 · MADE BETWEEN CLASSES.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

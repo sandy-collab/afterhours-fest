@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+!.env.example
+__pycache__
+*.py[cod]
+events.sqlite3
+data/
+*.zip
+*.mp4
+*.mp3
+*.png

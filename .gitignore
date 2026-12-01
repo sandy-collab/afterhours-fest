@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+events.sqlite3
+/data/
+__pycache__/
+*.py[cod]
+_video_build/
+tmp-edge-profile/
+afterhours-fest.zip
+afterhours-showcase-draft.mp4
+afterhours-with-voice.mp4
+afterhours-showcase-cover.png
+Record*.mp3

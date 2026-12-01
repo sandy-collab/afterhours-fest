@@ -1,0 +1,12 @@
+{
+  "$schema": "https://embarko.ai/schema/embarko.json",
+  "appId": "cmwwdm49j054m6t0wqpg2u6f6",
+  "schedules": [
+    {
+      "cron": "*/5 * * * *",
+      "path": "/tasks/cleanup-expired-events",
+      "timezone": "Asia/Kolkata",
+      "name": "remove expired fest events"
+    }
+  ]
+}
